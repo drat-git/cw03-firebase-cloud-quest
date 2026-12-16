@@ -1,0 +1,49 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "dr-hw02-board-4360",
+          "appId": "1:768328785903:android:2a3860146101421d25e01a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "dr-hw02-board-4360",
+          "configurations": {
+            "android": "1:768328785903:android:2a3860146101421d25e01a"
+          }
+        }
+      }
+    }
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "emulators": {
+    "auth": {
+      "port": 9193
+    },
+    "firestore": {
+      "port": 8283,
+      "websocketPort": 9263
+    },
+    "functions": {
+      "port": 5093
+    },
+    "ui": {
+      "enabled": true,
+      "port": 4093
+    },
+    "hub": {
+      "port": 4493
+    },
+    "logging": {
+      "port": 4593
+    }
+  }
+}
